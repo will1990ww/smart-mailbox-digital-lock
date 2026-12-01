@@ -1,0 +1,13 @@
+# Dependencies and build output (dist/ is rebuilt by `npm run build` and by Cloudflare on every deploy)
+node_modules/
+dist/
+.wrangler/
+# Local settings and OS files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+# Large original photos (only the optimised copies in src/assets/img/ are committed)
+originals/*
+!originals/README.md

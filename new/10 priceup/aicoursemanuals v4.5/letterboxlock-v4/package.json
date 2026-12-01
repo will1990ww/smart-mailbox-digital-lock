@@ -1,0 +1,26 @@
+{
+  "name": "letterboxlock-sg",
+  "version": "4.5.0",
+  "private": true,
+  "description": "Letterbox Locksmith Service: static website built from GitHub, hosted on Cloudflare (Workers static assets).",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node tools/serve.mjs 8080",
+    "dev": "node build.mjs && node tools/serve.mjs 8080",
+    "lint": "node tools/lint.mjs",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node build.mjs && node --test tests/*.test.mjs",
+    "verify": "npm run lint && npm run typecheck && npm test",
+    "test:browser": "python3 tests/browser/e2e.py",
+    "launch-check": "node tools/launch-check.mjs",
+    "docs:assets": "node tools/asset-guide.mjs",
+    "images": "node tools/optimise-images.mjs",
+    "indexnow": "node tools/indexnow.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.5",
+    "typescript": "5.8.3"
+  }
+}

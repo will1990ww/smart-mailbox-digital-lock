@@ -1,0 +1,16 @@
+// Cloudflare Workers static-assets configuration (no server code: every request is served from dist/).
+// Docs: https://developers.cloudflare.com/workers/static-assets/
+// The Worker name in the Cloudflare dashboard must match "name" below, or Cloudflare's Git builds will fail.
+{
+  "name": "letterboxlock-sg",
+  "compatibility_date": "2026-11-09",
+  "assets": {
+    "directory": "./dist",
+    // /products → 307 → /products/ ; folder pages are served with a trailing slash (matches our canonical URLs).
+    "html_handling": "auto-trailing-slash",
+    // Unknown URLs get dist/404.html with a real 404 status.
+    "not_found_handling": "404-page"
+  },
+  // Keeps the free *.workers.dev address for previews before the domain is connected.
+  "workers_dev": true
+}
