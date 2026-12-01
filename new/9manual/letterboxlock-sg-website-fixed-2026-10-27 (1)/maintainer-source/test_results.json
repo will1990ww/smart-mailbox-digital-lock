@@ -1,0 +1,232 @@
+[
+ {
+  "check": "no JS errors /",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "all photos load /",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "no JS errors /products/",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "all photos load /products/",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "no JS errors /order/",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "all photos load /order/",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "no JS errors /hdb-letterbox-lock/",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "all photos load /hdb-letterbox-lock/",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "no JS errors /lost-letterbox-key/",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "all photos load /lost-letterbox-key/",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "no JS errors /zh/",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "all photos load /zh/",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "no JS errors /zh/order/",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "all photos load /zh/order/",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "no JS errors /zh/products/",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "all photos load /zh/products/",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "no JS errors /about/",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "all photos load /about/",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "no JS errors /zh/hdb-letterbox-lock/",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "all photos load /zh/hdb-letterbox-lock/",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "no JS errors /zh/about/",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "all photos load /zh/about/",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "no-JS: homepage sections visible",
+  "pass": true,
+  "detail": "0 hidden"
+ },
+ {
+  "check": "no-JS: all product cards visible",
+  "pass": true,
+  "detail": "10 visible"
+ },
+ {
+  "check": "no-JS: order WhatsApp fallback shown",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "script blocked: page marked js-failed and content visible",
+  "pass": true,
+  "detail": "class=\"snap js js-failed\", hidden=0"
+ },
+ {
+  "check": "script blocked: order fallback shown",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "mobile submit: exactly one WhatsApp hand-off in the same tab",
+  "pass": true,
+  "detail": "popups=0 same-tab=1"
+ },
+ {
+  "check": "desktop submit: exactly one WhatsApp tab, order page kept",
+  "pass": true,
+  "detail": "popups=1 same-tab=0"
+ },
+ {
+  "check": "desktop submit: message contains order lines and sector",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "validation: empty postal code blocked with message",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "validation: lost key requires authorisation tick",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "lost key fee shown per mailbox (S$25)",
+  "pass": true,
+  "detail": "1 × P2 Battery-Free Combination\tS$50 | Lost-key opening · 1 × S$25\tS$25 | Installation, call-out & travel\tIncluded | Estimated total\tS$75 |  | Add 4 more for 5%"
+ },
+ {
+  "check": "desktop: header order link visible",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "desktop: header count updates after add",
+  "pass": true,
+  "detail": "1"
+ },
+ {
+  "check": "analytics: one add_to_cart event per click (no duplicate)",
+  "pass": true,
+  "detail": "1 events"
+ },
+ {
+  "check": "order: list shows the added lock, empty note hidden",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "order: per-line quantity edit updates total",
+  "pass": true,
+  "detail": "qty=3 total=S$150"
+ },
+ {
+  "check": "order: remove button names the product",
+  "pass": true,
+  "detail": "Remove P2 Battery-Free Combination"
+ },
+ {
+  "check": "order: empty-list note shown after removing",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "order: colour swatches have accessible names",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "analytics: WhatsApp click reported as whatsapp_click",
+  "pass": true,
+  "detail": "1"
+ },
+ {
+  "check": "drawer: background inert while open",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "drawer: Tab and Shift+Tab stay inside",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "drawer: Escape closes, focus returns to Menu, page released",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "zh order: remove label in Chinese",
+  "pass": true,
+  "detail": "移除 P4 WT 触摸屏电子密码锁"
+ }
+]

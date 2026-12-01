@@ -1,0 +1,15 @@
+{
+ "title": "信箱锁服务取消｜新加坡信箱锁",
+ "description": "信箱锁服务如需取消或改期，可通过 WhatsApp 发讯息或来电联系我们。装好确认后才付款，不收订金，因此无需退款。请尽量在我们出发前通知，方便将时段安排给其他客户。",
+ "main_html": "<header class=\"phead\"><div class=\"narrow\"><nav class=\"crumbs\" aria-label=\"面包屑导航\"><ol><li><a href=\"/\">首页</a></li><li aria-current=\"page\">取消政策</li></ol></nav><h1>取消政策</h1><p class=\"lead\">本页为中文译本，仅供参考；如与<a href=\"/cancellation/\" hreflang=\"en-SG\" lang=\"en\">英文版本</a>有任何出入，以英文版本为准。</p><p class=\"lead\">不收订金，因此无需退款。</p>\n  \n  <p class=\"updated\">更新日期：<time datetime=\"2026-10-27\">2026-10-27</time></p></div></header>\n<section class=\"sec\"><div class=\"narrow\"><div class=\"prose\"><p>由于装好确认后才付款，我们不收订金，因此没有订金需要退还。如需取消或改期，请通过 WhatsApp 发讯息或来电联系我们，尽量在我们出发前通知，方便将您的时段安排给其他客户。</p></div></div></section>",
+ "strings": {
+  "Home": "首页",
+  "Cancellation": "取消政策"
+ },
+ "meta": {
+  "model": "gpt-6.1-sol",
+  "attempts": 1,
+  "seconds": 7,
+  "usage": 2189
+ }
+}

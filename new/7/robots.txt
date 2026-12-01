@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /src/
+Disallow: /tests/
+Disallow: /tools/
+Disallow: /deploy/
+Disallow: /preview/
+
+Sitemap: https://www.letterboxlock.sg/sitemap.xml

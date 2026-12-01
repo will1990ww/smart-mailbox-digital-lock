@@ -1,0 +1,15 @@
+{
+ "title": "信箱锁隐私政策｜PDPA",
+ "description": "了解我们如何依据新加坡《个人资料保护法》（PDPA）收集、使用及保护个人资料，包括 WhatsApp 信息、信箱照片、地址及现场查看证件；资料仅用于报价、安排施工及履行保修。",
+ "main_html": "<header class=\"phead\"><div class=\"narrow\"><nav class=\"crumbs\" aria-label=\"页面导航\"><ol><li><a href=\"/\">首页</a></li><li aria-current=\"page\">隐私政策</li></ol></nav><h1>隐私政策</h1><p class=\"lead\">本页为中文译本，仅供参考；如与<a href=\"/privacy-policy/\" hreflang=\"en-SG\" lang=\"en\">英文版本</a>有任何出入，以英文版本为准。</p><p class=\"lead\">我们只收集完成工作所需的资料。</p>\n  \n  <p class=\"updated\">更新日期：<time datetime=\"2026-10-27\">2026-10-27</time></p></div></header>\n<section class=\"sec\"><div class=\"narrow\"><div class=\"prose\"><h2>我们收集什么</h2><ul><li>您联系我们时提供的姓名和电话号码</li><li>您的信箱照片</li><li>您在对话中提供的地址</li></ul><h2>身份证件</h2><p>因信箱钥匙丢失而需要开锁时，我们会在现场查看身份证件，确认您有权开启信箱。我们绝不复印或拍摄证件。</p><h2>本网站</h2><p>订购表单只会将您选择的锁款、数量、信箱状况、2 位数邮区及估价放入 WhatsApp 链接。您的座号、单位及完整邮编绝不会放入链接。您的订单清单仅保存在您自己的设备上（浏览器储存空间），不含任何个人资料。如启用网站分析功能，只会记录匿名的页面浏览及按钮操作。</p><h2>资料用途与保存期限</h2><p>我们仅使用您的资料来报价、安排时间、完成工作及履行保修，并只在这些用途所需的期限内保存资料。我们不会出售您的资料，也不会将资料分享用于营销。</p><h2>您的权利</h2><p>如需查阅、更正或删除您的资料，或撤回同意，请通过 WhatsApp 发信息给我们，或致电 +65 8341 7888。</p></div></div></section>",
+ "strings": {
+  "Home": "首页",
+  "Privacy policy": "隐私政策"
+ },
+ "meta": {
+  "model": "gpt-6.1-sol",
+  "attempts": 1,
+  "seconds": 10,
+  "usage": 2995
+ }
+}

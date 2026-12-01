@@ -1,0 +1,18 @@
+{
+  "name": "letterboxlock-sg",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Letterbox Lock Singapore — static website (zero dependencies)",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node build.mjs --local",
+    "check": "node checks.mjs",
+    "test": "node --test",
+    "serve": "node serve.mjs",
+    "package": "node package.mjs",
+    "all": "node build.mjs && node checks.mjs && node --test && node package.mjs",
+    "review:add": "node tools/add-review.mjs"
+  }
+}

@@ -1,0 +1,4 @@
+Contact: https://wa.me/6583417888
+Expires: 2027-10-13T00:00:00.000Z
+Preferred-Languages: en, zh
+Canonical: https://www.letterboxlock.sg/.well-known/security.txt

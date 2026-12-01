@@ -1,0 +1,15 @@
+{
+ "title": "信箱锁服务条款｜新加坡信箱锁",
+ "description": "信箱锁供应与安装服务条款：以 WhatsApp 书面报价为准，完工确认后才付款，不收订金；装不上不收费，开启信箱须现场核实授权，公共区域工程须先获批准，保修详情见条款。",
+ "main_html": "<header class=\"phead\"><div class=\"narrow\"><nav class=\"crumbs\" aria-label=\"面包屑导航\"><ol><li><a href=\"/\">首页</a></li><li aria-current=\"page\">服务条款</li></ol></nav><h1>服务条款</h1><p class=\"lead\">本页为中文译本，仅供参考；如与<a href=\"/terms/\" hreflang=\"en-SG\" lang=\"en\">英文版本</a>有任何出入，以英文版本为准。</p><p class=\"lead\">适用于每项工作的服务条款，清楚易懂。</p>\n  \n  <p class=\"updated\">更新日期：<time datetime=\"2026-10-27\">2026-10-27</time></p></div></header>\n<section class=\"sec\"><div class=\"narrow\"><div class=\"prose\"><h2>报价</h2><p>网站上的价格与估价仅供参考。我们通过 WhatsApp 发送的书面报价才是适用价格。</p><h2>付款</h2><p>工作完成并经您确认后才付款，可使用 PayNow、现金或银行转账。不收订金。</p><h2>装不上不收费</h2><p>若我们根据您的照片确认了型号，到场却装不上，您无需支付任何费用，包括上门费。</p><h2>开启信箱的授权</h2><p>我们只为住户、屋主、租户或授权人开启上锁的信箱，并须先在现场查看相关证明。若授权不明确，我们可能拒绝承接该项工作。</p><h2>公共产业</h2><p>整座楼或公共区域的工程，须先取得管理委员会（MCST）、物业管理代理或市镇理事会的批准，才能安排施工时间。</p><h2>保修</h2><p>请参阅我们的<a href=\"/warranty/\">保修条款</a>。</p></div></div></section>",
+ "strings": {
+  "Home": "首页",
+  "Terms of service": "服务条款"
+ },
+ "meta": {
+  "model": "gpt-6.1-sol",
+  "attempts": 1,
+  "seconds": 11,
+  "usage": 2917
+ }
+}

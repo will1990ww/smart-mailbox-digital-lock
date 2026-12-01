@@ -1,0 +1,15 @@
+{
+ "title": "信箱锁兼容性指南｜装得上吗？",
+ "description": "信箱锁装得上吗？检查锁体长度、锁舌长度与转向，判断是否适合您的信箱。也可传一张照片，由我们书面确认适用型号；若确认的型号到场装不上，您无需付费。",
+ "main_html": "<header class=\"phead\"><div class=\"narrow\"><nav class=\"crumbs\" aria-label=\"面包屑导航\"><ol><li><a href=\"/\">首页</a></li><li aria-current=\"page\">装得上吗？</li></ol></nav><h1>装得上吗？信箱锁兼容性指南</h1><p class=\"lead\">三个要点决定信箱锁是否适用。您可以自己检查，也可以传一张照片，由我们书面确认。</p>\n  <div class=\"cta-row\"><a class=\"btn btn-wa btn-wide\" href=\"https://wa.me/6583417888?text=Hi%2C%20I&#39;d%20like%20a%20written%20quote%20for%20a%20letterbox%20lock.%20I&#39;ll%20send%20a%20photo%20of%20the%20mailbox%20front.\" data-wa=\"quote\" target=\"_blank\" rel=\"noopener\" data-ev=\"wa_hero\"><svg class=\"i\"><use href=\"#i-wa\"/></svg>传照片获取报价</a></div><ul class=\"assure\"><li>现在无需付款</li><li>先给书面报价</li><li>看过视频后才付款</li></ul>\n  <p class=\"updated\">更新于 <time datetime=\"2026-10-27\">2026-10-27</time></p></div></header>\n<section class=\"sec\"><div class=\"narrow\"><div class=\"prose\"><h2>1. 锁体长度与门板厚度</h2><p>锁体穿过门板，由背面的螺帽固定。长度必须足以穿过门板及门框凸边，但也不能太长，否则锁舌会碰到信箱内壁。</p><h2>2. 锁舌长度与形状</h2><p>锁舌是一根扁平金属条，转到门框后方时便能扣住信箱门。网上商品常标示 16 mm、20 mm 或 30 mm 等尺寸。测量时，从锁孔中心量到稍微超出门框边缘的位置。锁舌太短，门一晃就会打开；太长则无法转动。</p><h2>3. 转动方向</h2><p>有些信箱顺时针上锁，有些则逆时针上锁，取决于门框在哪一侧。锁舌必须设定为相应的转向。这是自行换锁最常出错的地方。请参阅<a href=\"/guides/clockwise-anticlockwise-letterbox-lock/\">顺时针与逆时针转向</a>。</p><h2>更简单的方法</h2><p>传一张信箱正面的正视照片；如果信箱门已打开，再拍一张门板内侧。我们会确认以上三个要点，并书面确认适用型号。若我们确认的型号到场装不上，您无需付费。</p></div></div></section>\n<section class=\"sec sec-soft\"><div class=\"wrap\"><div class=\"sec-head\"><h2>信箱锁适用常见问题</h2></div><div class=\"faq\" data-faq><details open><summary>能配合我信箱原本的锁吗？</summary><p>多数情况可以。传一张信箱正面的正视照片，我们会辨识开孔、锁舌类型与转向，再书面确认适用型号。若我们确认的型号到场装不上，您完全无需付费，也不收上门费。</p></details><details><summary>我可以自己换信箱锁吗？</summary><p>通常可以：前提是信箱已打开，您买到锁体长度和锁舌都合适的锁，并将锁舌设定为信箱所需的转向。最后这一步是自行换锁最常出错的地方。若您希望一次装好、有保障，我们提供信箱锁，S$50 起含安装，附 1 年保修，装不上不收费。</p></details></div></div></section>\n<section class=\"sec\"><div class=\"wrap\"><div class=\"sec-head\"><h2>相关指南</h2></div><div class=\"related\"><a href=\"/guides/letterbox-lock-cam-size/\">锁舌尺寸：16 mm 与 20 mm</a><a href=\"/guides/clockwise-anticlockwise-letterbox-lock/\">顺时针与逆时针转向</a><a href=\"/guides/how-to-change-letterbox-lock/\">如何换信箱锁</a><a href=\"/products/\">所有锁款与价格</a></div></div></section>",
+ "strings": {
+  "Home": "首页",
+  "Will it fit?": "装得上吗？"
+ },
+ "meta": {
+  "model": "gpt-6.1-sol",
+  "attempts": 1,
+  "seconds": 17,
+  "usage": 4401
+ }
+}

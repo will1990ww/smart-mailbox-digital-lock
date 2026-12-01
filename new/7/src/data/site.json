@@ -1,0 +1,918 @@
+{
+ "business": {
+  "name": "Letterbox Lock Singapore",
+  "url": "https://www.letterboxlock.sg/",
+  "phoneE164": "+6583417888",
+  "phoneDigits": "6583417888",
+  "phoneDisplay": "+65 8341 7888",
+  "hours": "Open 24 hours, every day",
+  "uen": "",
+  "email": "",
+  "warrantyText": "",
+  "googleReviewsUrl": "https://share.google/5KrhSxfXfAv1PAbaV",
+  "googleWriteReviewUrl": "",
+  "carousellUrl": "https://www.carousell.sg/u/carosalesg/",
+  "tradeCredentials": [],
+  "sameAs": [
+   "https://www.carousell.sg/u/carosalesg/"
+  ]
+ },
+ "pricing": {
+  "currency": "SGD",
+  "from": 50,
+  "to": 85,
+  "unlockFee": 25,
+  "urgentFee": 10,
+  "accessFees": {
+   "OPEN_WITH_KEY": {
+    "perUnit": 0,
+    "needsAuth": false,
+    "label": "Open — key or code available"
+   },
+   "LOST_KEY_LOCKED": {
+    "perUnit": 25,
+    "needsAuth": true,
+    "label": "Locked — key lost (opening +S$25 per unit)"
+   },
+   "DAMAGED_OR_JAMMED": {
+    "perUnit": 25,
+    "needsAuth": true,
+    "label": "Jammed or damaged (from +S$25 per unit)"
+   },
+   "NEW_MAILBOX": {
+    "perUnit": 0,
+    "needsAuth": false,
+    "label": "New mailbox / no lock fitted yet"
+   }
+  },
+  "scheduling": {
+   "STANDARD": {
+    "perJob": 0,
+    "label": "Standard — next route through my area",
+    "note": "Free. Arrival window confirmed before we travel."
+   },
+   "URGENT": {
+    "perJob": 10,
+    "label": "Urgent (+S$10 per visit)",
+    "note": "Special trip outside the planned route, any hour. Subject to availability."
+   }
+  },
+  "tiers": [
+   {
+    "minQty": 20,
+    "rate": null,
+    "label": "20+ units — written project quote after survey"
+   },
+   {
+    "minQty": 10,
+    "rate": 0.1,
+    "label": "10+ units — 10% off locks"
+   },
+   {
+    "minQty": 5,
+    "rate": 0.05,
+    "label": "5+ units — 5% off locks"
+   }
+  ],
+  "quantity": {
+   "min": 1,
+   "max": 100
+  }
+ },
+ "colours": {
+  "SILVER": {
+   "hex": "#c0c5cc",
+   "label": "Silver"
+  },
+  "BLACK": {
+   "hex": "#1f2937",
+   "label": "Black"
+  },
+  "WHITE": {
+   "hex": "#f1f5f9",
+   "label": "White"
+  }
+ },
+ "products": [
+  {
+   "id": "P1",
+   "name": "Traditional Key Lock",
+   "price": 50,
+   "colours": [
+    "SILVER"
+   ],
+   "cats": [
+    "key"
+   ],
+   "power": "none",
+   "access": "Key",
+   "digits": "—",
+   "backup": "Spare key included",
+   "img": "assets/img/gallery/p1-traditional-key-letterbox-lock.jpg",
+   "alt": "Silver keyed HDB letterbox lock supplied with two keys",
+   "blurb": "Classic keyed cam lock — the standard like-for-like HDB replacement.",
+   "bestFor": "Anyone happy with a key, and landlords wanting a quick swap between tenants.",
+   "feats": [
+    "2 keys included",
+    "Familiar, nothing to remember",
+    "Standard HDB fit"
+   ],
+   "pros": [
+    "Lowest cost in the range",
+    "Nothing to charge, reset or remember",
+    "Familiar for elderly residents"
+   ],
+   "cons": [
+    "Keys can be lost again",
+    "Copies must be cut for each family member"
+   ],
+   "notFor": "If losing keys is the reason you are calling us, a keyless model will serve you better.",
+   "supplied": "Lock body, cam, backing nut, 2 keys",
+   "orientation": "Vertical"
+  },
+  {
+   "id": "P2",
+   "name": "Battery-Free Combination",
+   "price": 50,
+   "colours": [
+    "BLACK",
+    "WHITE",
+    "SILVER"
+   ],
+   "cats": [
+    "combination"
+   ],
+   "power": "none",
+   "access": "3-digit code",
+   "digits": "3",
+   "backup": "None — code only",
+   "popular": true,
+   "img": "assets/img/gallery/p2-battery-free-combination-lock.jpg",
+   "alt": "Battery-free three-dial combination letterbox lock",
+   "blurb": "No key, no battery. Set your own 3-digit code. Our most popular model.",
+   "bestFor": "Families sharing access who never want to cut another key.",
+   "feats": [
+    "3-digit combination code",
+    "Set your own code",
+    "Share access without cutting keys"
+   ],
+   "pros": [
+    "No key to lose",
+    "Nothing to recharge or replace",
+    "Share the code instead of copying keys"
+   ],
+   "cons": [
+    "1,000 code combinations",
+    "Everyone who uses it must remember the code"
+   ],
+   "notFor": "If you want a physical key as a fallback, choose P3 instead.",
+   "supplied": "Lock body, cam, backing nut",
+   "orientation": "Vertical"
+  },
+  {
+   "id": "P3",
+   "name": "Combination + Backup Key",
+   "price": 55,
+   "colours": [
+    "BLACK",
+    "WHITE"
+   ],
+   "cats": [
+    "combination"
+   ],
+   "power": "none",
+   "access": "3-digit code",
+   "digits": "3",
+   "backup": "Key recovers a forgotten code",
+   "img": "assets/img/gallery/p3-combination-backup-key-lock.jpg",
+   "alt": "Combination letterbox lock supplied with a code-recovery key",
+   "blurb": "Keyless everyday access, with a backup key that recovers a forgotten code.",
+   "bestFor": "Keyless convenience with a safety net.",
+   "feats": [
+    "3-digit code",
+    "Code-recovery key",
+    "Black or white"
+   ],
+   "pros": [
+    "Keyless day to day",
+    "Backup key recovers a forgotten code",
+    "Black or white to match the bank"
+   ],
+   "cons": [
+    "Keep the backup key somewhere safe — not in the mailbox",
+    "1,000 code combinations"
+   ],
+   "notFor": "If nobody in the household will keep track of a backup key, P2 is simpler.",
+   "supplied": "Lock body, cam, backing nut, code-recovery key",
+   "orientation": "Vertical"
+  },
+  {
+   "id": "P4",
+   "name": "WT Digital Touch-PIN Lock",
+   "price": 60,
+   "colours": [
+    "BLACK"
+   ],
+   "cats": [
+    "digital"
+   ],
+   "power": "battery",
+   "access": "Touch PIN",
+   "digits": "4–14",
+   "backup": "Confirmed in your written quote",
+   "img": "assets/img/gallery/p4-wt-digital-touch-pin-lock.jpg",
+   "alt": "WT black touch-PIN digital letterbox lock keypad",
+   "blurb": "WT electronic touch keypad. Choose a PIN of 4 to 14 digits.",
+   "bestFor": "Anyone who wants a modern digital letterbox lock and doesn't mind a coin battery.",
+   "feats": [
+    "4–14 digit PIN",
+    "Low-battery warning",
+    "Fits most HDB and condo doors"
+   ],
+   "pros": [
+    "Fast to use in a dim corridor",
+    "PIN of 4 to 14 digits",
+    "Low-battery warning gives weeks of notice"
+   ],
+   "cons": [
+    "Needs a coin battery replaced periodically",
+    "Not our choice for mailboxes taking direct rain"
+   ],
+   "notFor": "Fully exposed outdoor mailboxes — choose zinc-alloy P6 or P9.",
+   "supplied": "Lock body, keypad, cam, backing nut, battery",
+   "orientation": "Vertical"
+  },
+  {
+   "id": "P5",
+   "name": "Ergonomic Combination Lock",
+   "price": 60,
+   "colours": [
+    "BLACK"
+   ],
+   "cats": [
+    "combination"
+   ],
+   "power": "none",
+   "access": "3-digit code",
+   "digits": "3",
+   "backup": "Key recovers the code only",
+   "img": "assets/img/gallery/p5-ergonomic-combination-lock.jpg",
+   "alt": "Easy-grip combination letterbox lock with large dials",
+   "blurb": "Large easy-grip dials and clear numerals, with code recovery.",
+   "bestFor": "Seniors, or anyone who finds small dials hard to turn.",
+   "feats": [
+    "Large easy-grip dials",
+    "High-contrast numerals",
+    "Code-recovery key"
+   ],
+   "pros": [
+    "Large dials are easy to grip",
+    "High-contrast numerals",
+    "No battery"
+   ],
+   "cons": [
+    "Slightly larger face than P2",
+    "1,000 code combinations"
+   ],
+   "notFor": "Very narrow doors — send a photo first.",
+   "supplied": "Lock body, cam, backing nut, code-recovery key",
+   "orientation": "Vertical"
+  },
+  {
+   "id": "P6",
+   "name": "Zinc Alloy Combination Lock",
+   "price": 65,
+   "colours": [
+    "SILVER"
+   ],
+   "cats": [
+    "combination"
+   ],
+   "power": "none",
+   "access": "3-digit code",
+   "digits": "3",
+   "backup": "Key recovers the code only",
+   "img": "assets/img/gallery/p6-zinc-alloy-combination-lock.jpg",
+   "alt": "Silver zinc-alloy combination letterbox lock",
+   "blurb": "Zinc-alloy body for outdoor and heavy-use mailboxes.",
+   "bestFor": "Landed gate-post and corridor mailboxes exposed to rain.",
+   "feats": [
+    "Zinc-alloy body",
+    "Larger dials",
+    "Code-recovery key"
+   ],
+   "pros": [
+    "Zinc-alloy body resists weather",
+    "Larger dials",
+    "No battery"
+   ],
+   "cons": [
+    "Silver only",
+    "1,000 code combinations"
+   ],
+   "notFor": "If you want 10,000 combinations outdoors, choose P9.",
+   "supplied": "Lock body, cam, backing nut, code-recovery key",
+   "orientation": "Vertical"
+  },
+  {
+   "id": "P7",
+   "name": "Horizontal Digital Lock",
+   "price": 65,
+   "colours": [
+    "BLACK"
+   ],
+   "cats": [
+    "digital"
+   ],
+   "power": "battery",
+   "access": "Touch PIN",
+   "digits": "4",
+   "backup": "Confirmed in your written quote",
+   "img": "assets/img/gallery/p7-horizontal-digital-lock.jpg",
+   "alt": "Compact horizontal digital letterbox lock for narrow mailbox doors",
+   "blurb": "Compact horizontal keypad for narrow or short mailbox doors.",
+   "bestFor": "Doors too narrow or short for a vertical keypad.",
+   "feats": [
+    "Horizontal layout",
+    "Electronic PIN",
+    "Compact footprint"
+   ],
+   "pros": [
+    "Fits narrow or short doors",
+    "Electronic PIN",
+    "Compact face"
+   ],
+   "cons": [
+    "Needs a coin battery",
+    "4-digit PIN only"
+   ],
+   "notFor": "If a vertical keypad fits your door, P4 is the more common body.",
+   "supplied": "Lock body, keypad, cam, backing nut, battery",
+   "orientation": "Horizontal"
+  },
+  {
+   "id": "P8",
+   "name": "4-Digit High Security",
+   "price": 75,
+   "colours": [
+    "BLACK"
+   ],
+   "cats": [
+    "combination"
+   ],
+   "power": "none",
+   "access": "4-digit code",
+   "digits": "4",
+   "backup": "Key recovers the code only",
+   "img": "assets/img/gallery/p8-4-digit-high-security-lock.jpg",
+   "alt": "Black four-digit high-security combination letterbox lock",
+   "blurb": "4 dials, 10,000 combinations, no battery.",
+   "bestFor": "Blocks that have had mail theft or tampering.",
+   "feats": [
+    "10,000 combinations",
+    "No battery",
+    "Code-recovery key"
+   ],
+   "pros": [
+    "10,000 combinations",
+    "No battery",
+    "Deters casual tampering"
+   ],
+   "cons": [
+    "Four dials take a moment longer",
+    "Black only"
+   ],
+   "notFor": "Exposed outdoor positions — choose P9.",
+   "supplied": "Lock body, cam, backing nut, code-recovery key",
+   "orientation": "Vertical"
+  },
+  {
+   "id": "P9",
+   "name": "4-Digit Zinc Alloy",
+   "price": 85,
+   "colours": [
+    "SILVER"
+   ],
+   "cats": [
+    "combination"
+   ],
+   "power": "none",
+   "access": "4-digit code",
+   "digits": "4",
+   "backup": "Key recovers the code only",
+   "img": "assets/img/gallery/p9-4-digit-zinc-alloy-lock.jpg",
+   "alt": "Premium silver zinc-alloy four-digit combination letterbox lock",
+   "blurb": "Our toughest build: zinc alloy plus 10,000 combinations.",
+   "bestFor": "Exposed, high-use mailboxes that need the widest code range.",
+   "feats": [
+    "Zinc-alloy body",
+    "10,000 combinations",
+    "Code-recovery key"
+   ],
+   "pros": [
+    "Toughest build in the range",
+    "10,000 combinations",
+    "No battery"
+   ],
+   "cons": [
+    "Highest price in the range",
+    "Silver only"
+   ],
+   "notFor": "A sheltered HDB corridor — P8 gives the same codes for less.",
+   "supplied": "Lock body, cam, backing nut, code-recovery key",
+   "orientation": "Vertical"
+  }
+ ],
+ "gallery": [
+  [
+   "job-01-keyed-replacement-tampines-hdb.jpg",
+   "Silver keyed lock fitted to a standard HDB letterbox door",
+   "Keyed replacement",
+   "Tampines · HDB"
+  ],
+  [
+   "job-02-block-wide-upgrade-punggol-hdb.jpg",
+   "Row of HDB letterboxes after a block-wide lock replacement",
+   "Block-wide upgrade",
+   "Punggol · HDB"
+  ],
+  [
+   "job-03-combination-upgrade-bishan-condo.jpg",
+   "Condominium mailbox with a new combination lock installed",
+   "Combination upgrade",
+   "Bishan · Condo"
+  ],
+  [
+   "job-04-lost-key-opening-bedok-hdb.jpg",
+   "Close-up of a re-keyed HDB mailbox latch after opening",
+   "Lost-key opening",
+   "Bedok · HDB"
+  ],
+  [
+   "job-05-keyless-conversion-yishun-hdb.jpg",
+   "Battery-free code lock fitted after a lost key",
+   "Keyless conversion",
+   "Yishun · HDB"
+  ],
+  [
+   "job-06-mcst-bulk-job-woodlands-condo.jpg",
+   "Condo mail room after a coordinated MCST bulk upgrade",
+   "MCST bulk job",
+   "Woodlands · Condo"
+  ],
+  [
+   "job-07-jammed-lock-jurong-west-hdb.jpg",
+   "Jammed HDB letterbox lock replaced and alignment corrected",
+   "Jammed lock",
+   "Jurong West · HDB"
+  ],
+  [
+   "job-08-digital-install-clementi-condo.jpg",
+   "WT touch-PIN digital lock installed on a condominium mailbox",
+   "Digital install",
+   "Clementi · Condo"
+  ],
+  [
+   "job-09-narrow-door-fit-ang-mo-kio-hdb.jpg",
+   "Narrow HDB mailbox door fitted with a horizontal lock body",
+   "Narrow-door fit",
+   "Ang Mo Kio · HDB"
+  ],
+  [
+   "job-10-outdoor-mailbox-serangoon-landed.jpg",
+   "Zinc-alloy lock chosen for a weather-exposed outdoor mailbox",
+   "Outdoor mailbox",
+   "Serangoon · Landed"
+  ],
+  [
+   "job-11-new-build-handover-tengah-bto.jpg",
+   "New BTO mailbox bank fitted with locks before handover",
+   "New-build handover",
+   "Tengah · BTO"
+  ],
+  [
+   "job-12-designer-fit-out-sengkang-condo.jpg",
+   "Interior designer project mailbox locks completed and tested",
+   "Designer fit-out",
+   "Sengkang · Condo"
+  ],
+  [
+   "job-13-midnight-callout-hougang-hdb.jpg",
+   "Late-night lost-key opening completed for an HDB resident",
+   "Late-night opening",
+   "Hougang · HDB"
+  ],
+  [
+   "job-14-urgent-install-pasir-ris-hdb.jpg",
+   "Urgent letterbox lock replacement completed after a jam",
+   "Urgent install",
+   "Pasir Ris · HDB"
+  ],
+  [
+   "job-15-ergonomic-fit-toa-payoh-hdb.jpg",
+   "Large-dial ergonomic lock fitted for an elderly resident",
+   "Ergonomic fit",
+   "Toa Payoh · HDB"
+  ],
+  [
+   "job-16-landed-gate-post-bukit-timah.jpg",
+   "Zinc-alloy lock fitted to a landed gate-post mailbox",
+   "Gate-post mailbox",
+   "Bukit Timah · Landed"
+  ],
+  [
+   "job-17-office-mailroom-kallang.jpg",
+   "Shared office mail room locks replaced outside business hours",
+   "Office mail room",
+   "Kallang · Commercial"
+  ],
+  [
+   "job-18-town-council-programme-yishun.jpg",
+   "Multi-block town council letterbox lock programme completed",
+   "Town council programme",
+   "Yishun · HDB"
+  ]
+ ],
+ "rail": [
+  {
+   "code": "NS",
+   "name": "North–South Line",
+   "stations": [
+    "Jurong East",
+    "Bukit Batok",
+    "Bukit Gombak",
+    "Choa Chu Kang",
+    "Yew Tee",
+    "Kranji",
+    "Marsiling",
+    "Woodlands",
+    "Admiralty",
+    "Sembawang",
+    "Canberra",
+    "Yishun",
+    "Khatib",
+    "Yio Chu Kang",
+    "Ang Mo Kio",
+    "Bishan",
+    "Braddell",
+    "Toa Payoh",
+    "Novena",
+    "Newton",
+    "Orchard",
+    "Somerset",
+    "Dhoby Ghaut",
+    "City Hall",
+    "Raffles Place",
+    "Marina Bay",
+    "Marina South Pier"
+   ]
+  },
+  {
+   "code": "EW",
+   "name": "East–West Line",
+   "stations": [
+    "Pasir Ris",
+    "Tampines",
+    "Simei",
+    "Tanah Merah",
+    "Bedok",
+    "Kembangan",
+    "Eunos",
+    "Paya Lebar",
+    "Aljunied",
+    "Kallang",
+    "Lavender",
+    "Bugis",
+    "City Hall",
+    "Raffles Place",
+    "Tanjong Pagar",
+    "Outram Park",
+    "Tiong Bahru",
+    "Redhill",
+    "Queenstown",
+    "Commonwealth",
+    "Buona Vista",
+    "Dover",
+    "Clementi",
+    "Jurong East",
+    "Chinese Garden",
+    "Lakeside",
+    "Boon Lay",
+    "Pioneer",
+    "Joo Koon",
+    "Gul Circle",
+    "Tuas Crescent",
+    "Tuas West Road",
+    "Tuas Link",
+    "Expo",
+    "Changi Airport"
+   ]
+  },
+  {
+   "code": "NE",
+   "name": "North East Line",
+   "stations": [
+    "HarbourFront",
+    "Outram Park",
+    "Chinatown",
+    "Clarke Quay",
+    "Dhoby Ghaut",
+    "Little India",
+    "Farrer Park",
+    "Boon Keng",
+    "Potong Pasir",
+    "Woodleigh",
+    "Serangoon",
+    "Kovan",
+    "Hougang",
+    "Buangkok",
+    "Sengkang",
+    "Punggol",
+    "Punggol Coast"
+   ]
+  },
+  {
+   "code": "CC",
+   "name": "Circle Line",
+   "stations": [
+    "Dhoby Ghaut",
+    "Bras Basah",
+    "Esplanade",
+    "Promenade",
+    "Nicoll Highway",
+    "Stadium",
+    "Mountbatten",
+    "Dakota",
+    "Paya Lebar",
+    "MacPherson",
+    "Tai Seng",
+    "Bartley",
+    "Serangoon",
+    "Lorong Chuan",
+    "Bishan",
+    "Marymount",
+    "Caldecott",
+    "Botanic Gardens",
+    "Farrer Road",
+    "Holland Village",
+    "Buona Vista",
+    "one-north",
+    "Kent Ridge",
+    "Haw Par Villa",
+    "Pasir Panjang",
+    "Labrador Park",
+    "Telok Blangah",
+    "HarbourFront",
+    "Keppel",
+    "Cantonment",
+    "Prince Edward Road",
+    "Bayfront",
+    "Marina Bay"
+   ]
+  },
+  {
+   "code": "DT",
+   "name": "Downtown Line",
+   "stations": [
+    "Bukit Panjang",
+    "Cashew",
+    "Hillview",
+    "Hume",
+    "Beauty World",
+    "King Albert Park",
+    "Sixth Avenue",
+    "Tan Kah Kee",
+    "Botanic Gardens",
+    "Stevens",
+    "Newton",
+    "Little India",
+    "Rochor",
+    "Bugis",
+    "Promenade",
+    "Bayfront",
+    "Downtown",
+    "Telok Ayer",
+    "Chinatown",
+    "Fort Canning",
+    "Bencoolen",
+    "Jalan Besar",
+    "Bendemeer",
+    "Geylang Bahru",
+    "Mattar",
+    "MacPherson",
+    "Ubi",
+    "Kaki Bukit",
+    "Bedok North",
+    "Bedok Reservoir",
+    "Tampines West",
+    "Tampines",
+    "Tampines East",
+    "Upper Changi",
+    "Expo"
+   ],
+   "upcoming": [
+    "Xilin",
+    "Sungei Bedok"
+   ]
+  },
+  {
+   "code": "TE",
+   "name": "Thomson–East Coast Line",
+   "stations": [
+    "Woodlands North",
+    "Woodlands",
+    "Woodlands South",
+    "Springleaf",
+    "Lentor",
+    "Mayflower",
+    "Bright Hill",
+    "Upper Thomson",
+    "Caldecott",
+    "Stevens",
+    "Napier",
+    "Orchard Boulevard",
+    "Orchard",
+    "Great World",
+    "Havelock",
+    "Outram Park",
+    "Maxwell",
+    "Shenton Way",
+    "Marina Bay",
+    "Gardens by the Bay",
+    "Tanjong Rhu",
+    "Katong Park",
+    "Tanjong Katong",
+    "Marine Parade",
+    "Marine Terrace",
+    "Siglap",
+    "Bayshore"
+   ],
+   "upcoming": [
+    "Bedok South",
+    "Sungei Bedok"
+   ]
+  },
+  {
+   "code": "BP",
+   "name": "Bukit Panjang LRT",
+   "stations": [
+    "Choa Chu Kang",
+    "South View",
+    "Keat Hong",
+    "Teck Whye",
+    "Phoenix",
+    "Bukit Panjang",
+    "Petir",
+    "Pending",
+    "Bangkit",
+    "Fajar",
+    "Segar",
+    "Jelapang",
+    "Senja"
+   ]
+  },
+  {
+   "code": "SK",
+   "name": "Sengkang LRT",
+   "stations": [
+    "Sengkang",
+    "Compassvale",
+    "Rumbia",
+    "Bakau",
+    "Kangkar",
+    "Ranggung",
+    "Cheng Lim",
+    "Farmway",
+    "Kupang",
+    "Thanggam",
+    "Fernvale",
+    "Layar",
+    "Tongkang",
+    "Renjong"
+   ]
+  },
+  {
+   "code": "PG",
+   "name": "Punggol LRT",
+   "stations": [
+    "Punggol",
+    "Cove",
+    "Meridian",
+    "Coral Edge",
+    "Riviera",
+    "Kadaloor",
+    "Oasis",
+    "Damai",
+    "Sam Kee",
+    "Teck Lee",
+    "Punggol Point",
+    "Samudera",
+    "Nibong",
+    "Sumang",
+    "Soo Teck"
+   ]
+  }
+ ],
+ "railUpdated": "October 2026",
+ "towns": [
+  "Ang Mo Kio",
+  "Bedok",
+  "Bishan",
+  "Boon Lay",
+  "Bukit Batok",
+  "Bukit Merah",
+  "Bukit Panjang",
+  "Bukit Timah",
+  "Choa Chu Kang",
+  "Clementi",
+  "Geylang",
+  "Hougang",
+  "Jurong East",
+  "Jurong West",
+  "Kallang",
+  "Marine Parade",
+  "Pasir Ris",
+  "Punggol",
+  "Queenstown",
+  "Sembawang",
+  "Sengkang",
+  "Serangoon",
+  "Tampines",
+  "Tengah",
+  "Toa Payoh",
+  "Woodlands",
+  "Yishun"
+ ],
+ "faq": {
+  "cost": [
+   "How much does a letterbox lock installation cost in Singapore?",
+   "Supply and installation starts from S$50 for a standard HDB or condo letterbox. If the mailbox is locked and the key is lost, opening adds S$25 per unit, so a typical open-and-replace job starts at S$75. Digital touch-PIN models start at S$60 and the range tops out at S$85. Urgent installation adds S$10. The final price is confirmed in writing after we review your photo."
+  ],
+  "digital-vs": [
+   "Digital letterbox lock or combination lock — which should I choose?",
+   "A digital touch-PIN lock is quicker in a dim corridor and accepts a longer PIN, but it runs on a coin battery. A mechanical combination lock never needs a battery, so it suits anyone who wants to fit it and forget it, and is the better choice for mailboxes exposed to rain. Seven of our nine models are battery-free."
+  ],
+  "24h": [
+   "Are you really open 24 hours?",
+   "Yes. We answer WhatsApp and phone round the clock, every day of the year, including public holidays. Late-night and early-morning lost-key openings are a regular part of what we do. Urgent installation, at any hour, carries a S$10 surcharge, stated in writing before we travel — there is no separate night rate and no emergency multiplier."
+  ],
+  "islandwide": [
+   "Do you service HDB and condo letterboxes islandwide?",
+   "Yes. We cover every HDB town and condominium in Singapore, plus landed homes and outdoor mailboxes. We plan routes across the island each day, so your job is slotted into the next run passing your postal sector and you get a confirmed arrival window before we travel."
+  ],
+  "lost": [
+   "I lost my letterbox key. Can you help?",
+   "Yes. We open the locked mailbox and fit a replacement lock the same visit. Opening starts from S$25 per unit and we verify on site that you are the resident, owner, tenant or an authorised person before anything is opened. ID is sighted only, never copied."
+  ],
+  "pay": [
+   "When do I pay?",
+   "After the job is done and you have confirmed it. We install the lock, send you a short video of it working, and you only pay once you are satisfied — by PayNow, cash or bank transfer. There is no deposit, nothing to pay online and no card details taken."
+  ],
+  "battery": [
+   "Is there a letterbox lock that does not need a battery?",
+   "Yes — most of our range. Our combination models (P2, P3, P5, P6, P8 and P9) and the keyed P1 have no battery at all, so there is nothing to charge and nothing to fail. Only the digital touch-PIN models (P4 and P7) use a replaceable battery, and those warn you before it runs low."
+  ],
+  "time": [
+   "How long does a letterbox lock replacement take?",
+   "Most single replacements take 15 to 30 minutes once we are on site and the mailbox is accessible. Bulk jobs for a whole block are scheduled as one coordinated visit."
+  ],
+  "approval": [
+   "Do I need HDB, town council or MCST approval to change my letterbox lock?",
+   "For your own unit's letterbox you do not normally need approval — the lock is yours to maintain, as long as it is a like-for-like fit and the letterbox itself is not altered. For a block-wide or common-area mailbox bank, the MCST, managing agent or town council must approve the works first, and we help prepare that request before anything is scheduled."
+  ],
+  "match": [
+   "Can you match the existing lock on my letterbox?",
+   "In most cases, yes. Send one straight-on photo of the mailbox front and we identify the cut-out, cam type and swivel direction, then confirm in writing which model fits. If we confirm a model and it does not fit on site, you pay nothing — including no attendance fee."
+  ],
+  "callout": [
+   "Do you charge a call-out fee?",
+   "No call-out fee and no attendance fee. Standard visits on our daily route carry no travel charge at all. The only additional charge is S$10 for urgent installation, a special arrangement outside our planned route — and that figure is in your written quote before we travel."
+  ],
+  "trade": [
+   "Do you work with interior designers and new construction projects?",
+   "Yes. We are a one-stop letterbox lock solution for interior designers, renovation firms, developers, MCSTs, managing agents, town councils, property agents and landlords, as well as individual residents. Projects get one consistent model across every unit, a written per-unit scope, work scheduled around your handover or TOP date, and a single consolidated invoice."
+  ],
+  "bto": [
+   "Should I change the letterbox lock after BTO key collection?",
+   "It is a sensible first-week job. The lock supplied with a new BTO letterbox has passed through several hands before yours. Replacement is a 15–30 minute visit from S$50 installed, and neighbours in the same block who order together get 5% off from 5 units and 10% off from 10."
+  ],
+  "diy": [
+   "Can I change a letterbox lock myself?",
+   "Often, yes — if you buy a lock with the right body length and cam, and index the cam to the turning direction your mailbox needs. That last step is where most DIY attempts go wrong. If you prefer it done once and guaranteed, we supply and fit from S$50 with no-fit, no-fee."
+  ]
+ },
+ "homeFaq": [
+  "cost",
+  "digital-vs",
+  "24h",
+  "islandwide",
+  "lost",
+  "pay",
+  "battery",
+  "time",
+  "approval",
+  "match",
+  "callout",
+  "trade"
+ ]
+}

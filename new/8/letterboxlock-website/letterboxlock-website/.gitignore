@@ -1,0 +1,4 @@
+node_modules/
+.DS_Store
+# Built by GitHub Actions on every push. Don't commit it.
+dist/

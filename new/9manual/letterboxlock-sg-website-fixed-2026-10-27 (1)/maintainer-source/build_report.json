@@ -1,0 +1,305 @@
+{
+ "stage": "full",
+ "pages": 74,
+ "zh_built": [
+  "24-hour-letterbox-locksmith",
+  "mailbox-lock-replacement",
+  "letterbox-lock-installation",
+  "interior-designers-developers",
+  "hdb-letterbox-lock",
+  "condo-mailbox-lock",
+  "group-letterbox-lock-replacement",
+  "compatibility-guide",
+  "repair-or-replace",
+  "about",
+  "privacy-policy",
+  "terms",
+  "warranty",
+  "cancellation"
+ ],
+ "photos": [
+  [
+   "job-01-keyed-replacement-tampines-hdb.jpg",
+   [
+    1200,
+    1200
+   ],
+   142792,
+   124371,
+   false
+  ],
+  [
+   "job-02-block-wide-upgrade-punggol-hdb.jpg",
+   [
+    1200,
+    1200
+   ],
+   180206,
+   149265,
+   false
+  ],
+  [
+   "job-03-combination-upgrade-bishan-condo.jpg",
+   [
+    1200,
+    1600
+   ],
+   80682,
+   85705,
+   false
+  ],
+  [
+   "job-04-lost-key-opening-bedok-hdb.jpg",
+   [
+    923,
+    903
+   ],
+   96832,
+   74599,
+   false
+  ],
+  [
+   "job-05-keyless-conversion-yishun-hdb.jpg",
+   [
+    1200,
+    1600
+   ],
+   69472,
+   74215,
+   false
+  ],
+  [
+   "job-06-mcst-bulk-job-woodlands-condo.jpg",
+   [
+    994,
+    1195
+   ],
+   153079,
+   115433,
+   false
+  ],
+  [
+   "job-07-jammed-lock-jurong-west-hdb.jpg",
+   [
+    1003,
+    919
+   ],
+   142439,
+   111117,
+   false
+  ],
+  [
+   "job-08-digital-install-clementi-condo.jpg",
+   [
+    952,
+    1297
+   ],
+   169453,
+   129735,
+   false
+  ],
+  [
+   "p1-traditional-key-letterbox-lock.jpg",
+   [
+    770,
+    723
+   ],
+   72464,
+   57035,
+   false
+  ],
+  [
+   "p2-battery-free-combination-lock.jpg",
+   [
+    1032,
+    908
+   ],
+   70852,
+   54128,
+   false
+  ],
+  [
+   "p3-combination-backup-key-lock.jpg",
+   [
+    460,
+    316
+   ],
+   29139,
+   23224,
+   false
+  ],
+  [
+   "p4-wt-digital-touch-pin-lock.jpg",
+   [
+    274,
+    326
+   ],
+   28331,
+   9361,
+   false
+  ],
+  [
+   "p5-ergonomic-combination-lock.jpg",
+   [
+    759,
+    760
+   ],
+   42913,
+   32395,
+   false
+  ],
+  [
+   "p6-zinc-alloy-combination-lock.jpg",
+   [
+    800,
+    800
+   ],
+   37697,
+   37585,
+   true
+  ],
+  [
+   "p7-horizontal-digital-lock.jpg",
+   [
+    729,
+    584
+   ],
+   36567,
+   28004,
+   false
+  ],
+  [
+   "p8-4-digit-high-security-lock.jpg",
+   [
+    616,
+    563
+   ],
+   31128,
+   23572,
+   false
+  ],
+  [
+   "p9-4-digit-zinc-alloy-lock.jpg",
+   [
+    800,
+    800
+   ],
+   45763,
+   42866,
+   false
+  ]
+ ],
+ "tally": {
+  "css:wa-contrast": 1,
+  "css:rv-guard": 1,
+  "css:rv-in": 1,
+  "css:top-only": 1,
+  "css:faq-collapsed": 1,
+  "css:cart-grid": 1,
+  "css:cjk-font": 1,
+  "no-js-class": 60,
+  "no-js-inline": 60,
+  "logo-aria": 60,
+  "lightbox-label": 60,
+  "dup-add-to-cart": 136,
+  "swatch-role": 184,
+  "gallery-thumbs": 48,
+  "hdr-order": 60,
+  "nav-order-dup": 60,
+  "stat-from-installed": 4,
+  "stat-from-installed-60": 1,
+  "stat-all-in": 1,
+  "all-in": 4,
+  "all-in-cap": 1,
+  "lost-key-fee": 10,
+  "bulk-on-locks": 9,
+  "since-2015": 1,
+  "verified": 12,
+  "footer-dedicated": 42,
+  "schema-dedicated": 60,
+  "toughest": 19,
+  "toughest-zh": 9,
+  "toughest-pro": 1,
+  "toughest-pro-zh": 1,
+  "jammed-per-mailbox": 1,
+  "jammed-per-mailbox-zh": 1,
+  "footer-24h": 42,
+  "footer-24h-zh": 16,
+  "zh-payment": 16,
+  "mrt-h2": 1,
+  "mrt-p": 1,
+  "learn-more-1": 1,
+  "learn-more-2": 1,
+  "learn-more-zh-1": 1,
+  "learn-more-zh-2": 1,
+  "all-in-zh": 5,
+  "stat-all-in-zh": 1,
+  "since-2015-zh": 1,
+  "areas-h1": 1,
+  "zh-hero-replacement": 1,
+  "zh-pay-after-video": 17,
+  "zh-hdb-like-for-like": 10,
+  "zh-name-p5": 26,
+  "zh-name-p3": 26,
+  "zh-step-photo": 1,
+  "zh-group-label": 33,
+  "zh-bto-first-mention": 19,
+  "title:24-hour-letterbox-locksmith": 3,
+  "desc:24-hour-letterbox-locksmith": 3,
+  "h1:24-hour-letterbox-locksmith": 1,
+  "title:areas": 3,
+  "desc:areas": 3,
+  "desc:bto-letterbox-lock": 3,
+  "h1:bto-letterbox-lock": 1,
+  "desc:condo-mailbox-lock": 3,
+  "h1:condo-mailbox-lock": 1,
+  "title:digital-letterbox-lock": 3,
+  "title:group-letterbox-lock-replacement": 3,
+  "desc:group-letterbox-lock-replacement": 3,
+  "h1:group-letterbox-lock-replacement": 1,
+  "desc:hdb-letterbox-lock": 3,
+  "h1:hdb-letterbox-lock": 1,
+  "title:home": 3,
+  "h1:home": 1,
+  "title:interior-designers-developers": 3,
+  "desc:interior-designers-developers": 3,
+  "desc:letterbox-lock-installation": 3,
+  "title:letterbox-lock-price": 3,
+  "title:letterbox-lock-replacement": 3,
+  "desc:letterbox-lock-replacement": 3,
+  "title:lost-letterbox-key": 3,
+  "lost-key-prefill": 2,
+  "h1:mailbox-lock-replacement": 1,
+  "title:moving-in-change-letterbox-lock": 3,
+  "title:no-battery-letterbox-lock": 3,
+  "h1:no-battery-letterbox-lock": 1,
+  "order-jsfail": 2,
+  "products-h2": 2,
+  "title:products/p5-ergonomic-combination-lock": 3,
+  "title:products/p6-zinc-alloy-combination-lock": 3,
+  "title:superglued-letterbox-lock": 3,
+  "title:zh": 3,
+  "desc:zh": 3,
+  "h1:zh": 1,
+  "title:zh/letterbox-lock-price": 3,
+  "desc:zh/letterbox-lock-price": 3,
+  "title:zh/letterbox-lock-replacement": 3,
+  "desc:zh/letterbox-lock-replacement": 3,
+  "title:zh/lost-letterbox-key": 3,
+  "desc:zh/lost-letterbox-key": 3,
+  "title:zh/products": 3,
+  "desc:zh/products": 3,
+  "gallery-thumbs-zh": 8,
+  "zh-card-canonical": 33,
+  "zh-link-repointed": 406,
+  "zh-link-labelled-en": 72,
+  "en-lang-switch": 14,
+  "en-drawer-switch": 14
+ },
+ "problems": [],
+ "versions": {
+  "css": "dea57393a6",
+  "js": "cc438f3401",
+  "zh_js": "162db0815c"
+ }
+}

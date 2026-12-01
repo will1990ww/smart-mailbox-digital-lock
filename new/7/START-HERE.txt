@@ -1,0 +1,32 @@
+LETTERBOX LOCK SINGAPORE — WEBSITE v3
+=====================================
+
+IMPORTANT: unzip INTO your existing project folder and choose "Replace".
+Your photos in assets/img/ (gallery/, og-cover.jpg) are NOT in this zip and
+must stay where they are. Nothing else of yours is deleted.
+
+1. PREVIEW ON YOUR PC (no internet needed)
+   Option A — double-click:   run   npm run preview   then open  preview\index.html
+   Option B — local server:   run   npm run serve     then open  http://localhost:8080
+
+2. PUBLISH
+   npm run all
+   -> builds, checks every page, runs tests, and creates
+      deploy\letterboxlock-site.zip  — upload its contents to your web root.
+
+3. EVERYDAY EDITS (then run  npm run build )
+   Prices, products, FAQ, stations, phone ....  src\data\site.json
+   Reviews and rating badges ..................  src\data\reviews.json  (or: npm run review:add)
+   Page wording ...............................  src\pages\inner.mjs (inner pages), src\pages\home.mjs
+   Chinese wording ............................  src\lib\i18n.mjs
+   Colours / layout ...........................  assets\css\site.css
+
+4. BEFORE GO-LIVE CHECKLIST
+   [ ] Add your Google reviews (npm run review:add) and the Google rating in src\data\reviews.json
+   [ ] Optional: warranty period -> "warrantyText" in src\data\site.json
+       (your Carousell listing says "3-month warranty, 1-for-1 exchange" — confirm before publishing)
+   [ ] Optional: UEN -> "uen" in src\data\site.json (left blank as requested)
+   [ ] After upload: Google Search Console -> submit sitemap.xml, request indexing of
+       /products/, /about/ and /lost-letterbox-key/ (they showed old prices/hours)
+
+Requires Node.js 18 or newer. No npm install needed — zero dependencies.

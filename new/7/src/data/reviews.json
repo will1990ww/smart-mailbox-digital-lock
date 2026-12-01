@@ -1,0 +1,64 @@
+{
+ "_readme": [
+  "Only genuine reviews, copied unedited from the public source shown in 'source'. Never edit wording.",
+  "Google reviews: copy from your Google Business Profile and add with source 'Google'. Then set google.rating / google.count.",
+  "Carousell reviews below were copied on 13 Oct 2026 from https://www.carousell.sg/u/carosalesg/ (letterbox-lock listings only).",
+  "Dates are approximate (Carousell shows relative dates). Run: npm run build"
+ ],
+ "google": {
+  "rating": null,
+  "count": null,
+  "asOf": ""
+ },
+ "carousell": {
+  "rating": 4.99,
+  "count": 135,
+  "asOf": "Oct 2026",
+  "years": 11,
+  "note": "seller rating across all our Carousell listings"
+ },
+ "reviews": [
+  {
+   "author": "savage",
+   "source": "Carousell",
+   "date": "2026-10",
+   "text": "Value for money the seller is a accommodating installer. his response is fast and his service is good too. recommended.",
+   "job": "Combination lock replacement + unlocking"
+  },
+  {
+   "author": "shu.weaan",
+   "source": "Carousell",
+   "date": "2026-09",
+   "text": "I've lost my letterbox key and I chanced upon this seller to do a replacement. I compared it to a few other companies and I would say they had the best offer and service was very fast. 10/10 would recommend!",
+   "job": "Lost-key opening + digital lock"
+  },
+  {
+   "author": "firenze.singapore",
+   "source": "Carousell",
+   "date": "2026-09",
+   "text": "Excellent seller. Fast and prompt replies. Highly recommended! Thank you for the hassle free deal.",
+   "job": "Digital passcode letterbox lock"
+  },
+  {
+   "author": "5enorita",
+   "source": "Carousell",
+   "date": "2026-10",
+   "text": "Very prompt in replying msgs and explaining my queries. My lock is replaced the very next day. Workmanship is also excellent. Definitely recommend his service 👍",
+   "job": "Battery-free keyless lock, supply + install"
+  },
+  {
+   "author": "dontbsi",
+   "source": "Carousell",
+   "date": "2026-10",
+   "text": "prompt rply... thank you for helping me out...recommended fast and efficient",
+   "job": "Battery-free keyless lock"
+  },
+  {
+   "author": "kkk1989123",
+   "source": "Carousell",
+   "date": "2026-10",
+   "text": "Fantastic seller to deal with, highly recommended!!",
+   "job": "Combination lock, supply + installation"
+  }
+ ]
+}

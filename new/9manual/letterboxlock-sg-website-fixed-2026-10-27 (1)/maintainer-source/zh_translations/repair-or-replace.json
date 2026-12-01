@@ -1,0 +1,15 @@
+{
+ "title": "信箱锁维修还是更换？｜新加坡指南",
+ "description": "信箱锁转动不顺或卡住，什么时候能修，什么时候更换更省钱、更安全？本指南说明常见故障及处理方式。卡锁维修 S$25 起，换锁 S$50 起；看照片评估，先给书面报价。",
+ "main_html": "<header class=\"phead\"><div class=\"narrow\"><nav class=\"crumbs\" aria-label=\"面包屑导航\"><ol><li><a href=\"/\">首页</a></li><li aria-current=\"page\">维修还是更换？</li></ol></nav><h1>信箱锁该维修还是更换？</h1><p class=\"lead\">不是每个转动不顺的信箱锁都需要更换。以下是我们的判断方式，我们一定会告诉您哪种处理更省钱。</p>\n  <div class=\"cta-row\"><a class=\"btn btn-wa btn-wide\" href=\"https://wa.me/6583417888?text=Hi%2C%20I&#39;d%20like%20a%20written%20quote%20for%20a%20letterbox%20lock.%20I&#39;ll%20send%20a%20photo%20of%20the%20mailbox%20front.\" data-wa=\"quote\" target=\"_blank\" rel=\"noopener\" data-ev=\"wa_hero\"><svg class=\"i\"><use href=\"#i-wa\"/></svg>传照片，获取报价</a></div><ul class=\"assure\"><li>现在无需付款</li><li>先给书面报价</li><li>看过运作视频后才付款</li></ul>\n  <p class=\"updated\">更新日期：<time datetime=\"2026-10-27\">2026-10-27</time></p></div></header>\n<section class=\"sec\"><div class=\"wrap\"><div class=\"sec-head\"><h2>快速判断指南</h2></div><div class=\"tbl-wrap\" tabindex=\"0\" role=\"region\" aria-label=\"快速判断指南\"><table class=\"tbl\"><thead><tr><th scope=\"col\">故障现象</th><th scope=\"col\">通常的处理方式</th><th scope=\"col\">原因</th></tr></thead><tbody><tr><th scope=\"row\">钥匙能转，但门打不开</th><td>维修</td><td>锁舌松动或位置不对</td></tr><tr><th scope=\"row\">钥匙很难转动</th><td>维修或更换</td><td>锁具磨损或信箱门下垂</td></tr><tr><th scope=\"row\">钥匙断在锁里</th><td>更换</td><td>参阅<a href=\"/broken-key-stuck-letterbox/\">钥匙断在锁里</a></td></tr><tr><th scope=\"row\">锁被灌胶或损坏</th><td>更换</td><td>参阅<a href=\"/superglued-letterbox-lock/\">信箱锁被强力胶堵住</a></td></tr><tr><th scope=\"row\">钥匙丢失／前租客留有钥匙</th><td>更换</td><td>安全考虑</td></tr><tr><th scope=\"row\">锁芯空转</th><td>更换</td><td>内部机构故障</td></tr></tbody></table></div></div></section>\n<section class=\"sec sec-soft\"><div class=\"wrap\"><div class=\"sec-head\"><h2>常见问题</h2></div><div class=\"faq\" data-faq><details open><summary>信箱锁卡住了，可以只修不换吗？</summary><p>通常可以。锁舌位置不对或信箱门下垂，都可以调整。我们会根据您的照片评估，并提供书面报价，维修 S$25 起。</p></details></div></div></section>\n<section class=\"sec\"><div class=\"wrap\"><div class=\"sec-head\"><h2>相关内容</h2></div><div class=\"related\"><a href=\"/letterbox-lock-not-turning/\">信箱锁转不动</a><a href=\"/letterbox-lock-replacement/\">信箱锁更换</a><a href=\"/letterbox-lock-price/\">价目表</a></div></div></section>",
+ "strings": {
+  "Home": "首页",
+  "Repair or replace?": "维修还是更换？"
+ },
+ "meta": {
+  "model": "gpt-6.1-sol",
+  "attempts": 1,
+  "seconds": 14,
+  "usage": 3878
+ }
+}

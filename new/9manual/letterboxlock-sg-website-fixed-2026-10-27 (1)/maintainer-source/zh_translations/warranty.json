@@ -1,0 +1,15 @@
+{
+ "title": "信箱锁保修｜锁具与安装保修 1 年",
+ "description": "我们供应并安装的每个信箱锁，自安装日起享有 1 年保修，涵盖正常使用下的锁具故障及安装问题。保修期内免费维修或更换，保修上门不收上门费。",
+ "main_html": "<header class=\"phead\"><div class=\"narrow\"><nav class=\"crumbs\" aria-label=\"面包屑导航\"><ol><li><a href=\"/\">首页</a></li><li aria-current=\"page\">保修</li></ol></nav><h1>保修</h1><p class=\"lead\">本页为中文译本，仅供参考；如与<a href=\"/warranty/\" hreflang=\"en-SG\" lang=\"en\">英文版本</a>有任何出入，以英文版本为准。</p><p class=\"lead\">锁具及我们的安装均享有 1 年保修。</p>\n  \n  <p class=\"updated\">更新于 <time datetime=\"2026-10-27\">2026-10-27</time></p></div></header>\n<section class=\"sec\"><div class=\"narrow\"><div class=\"prose\"><h2>保修范围</h2><p>我们供应并安装的每个锁具，自安装日起享有 12 个月保修，涵盖正常使用下出现的故障，包括锁具本身及我们的安装工艺。</p><h2>我们如何处理</h2><p>我们会再次上门，免费维修或更换锁具，不收上门费。</p><h2>不在保修范围内的情况</h2><ul><li>蓄意破坏、外力、意外或使用不当造成的损坏</li><li>电子密码信箱锁的纽扣电池（可更换的耗材）</li><li>忘记仅支持密码开锁型号的密码</li><li>非由我们供应的锁具</li></ul><h2>如何申请保修</h2><p>请在该次服务的原有 WhatsApp 对话中联系我们。该对话就是您的购买凭证。</p></div></div></section>",
+ "strings": {
+  "Home": "首页",
+  "Warranty": "保修"
+ },
+ "meta": {
+  "model": "gpt-6.1-sol",
+  "attempts": 1,
+  "seconds": 6,
+  "usage": 2588
+ }
+}
