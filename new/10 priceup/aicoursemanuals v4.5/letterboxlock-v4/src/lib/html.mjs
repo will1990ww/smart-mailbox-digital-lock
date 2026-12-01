@@ -47,7 +47,7 @@ export function picture(name, { sizes = '(min-width: 960px) 30vw, (min-width: 60
   const dir = imageDir(name);
   const srcset = im.widths.map((w) => `/assets/img/${dir}/${name}-${w}.webp ${w}w`).join(', ');
   const w = im.widths[0], h = Math.round(w * 3 / 4);
-  return `<figure class="pic${cls ? ' ' + cls : ''}"><img src="/assets/img/${dir}/${name}-${w}.webp" srcset="${srcset}" sizes="${sizes}" alt="${esc(lang === 'zh' && im.altZh ? im.altZh : im.alt)}" width="${w}" height="${h}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">${im.sample ? `<figcaption class="sample-tag">${lang === 'zh' ? '示例图片' : 'Sample photo'}</figcaption>` : ''}</figure>`;
+  return `<figure class="pic${cls ? ' ' + cls : ''}"><img src="/assets/img/${dir}/${name}-${w}.webp" srcset="${srcset}" sizes="${sizes}" alt="${esc(lang === 'zh' && im.altZh ? im.altZh : im.alt)}" width="${w}" height="${h}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">${im.sample ? `<figcaption class="sample-tag">${lang === 'zh' ? '实物照片' : 'Actual Product'}</figcaption>` : ''}</figure>`;
 }
 
 /* ------------------------------------------------------------- product */
